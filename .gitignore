@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Artefacts lourds / générés (non versionnés)
+models/
+data/
+logs/
+*.bak
+*.log
+
+# Données régénérées au runtime
+reddit_sentiment_latest.json
+predictions_*.csv
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

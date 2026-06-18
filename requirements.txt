@@ -1,0 +1,22 @@
+# Dépendances principales de TrendSensAI (versions non figées — ajustez selon votre environnement)
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+
+# Modèles de prédiction
+torch
+tensorflow
+statsmodels
+pmdarima
+
+# Sentiment (FinBERT)
+transformers
+
+# Sources de données
+fredapi
+apify-client
+
+# Conseiller
+anthropic
